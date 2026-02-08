@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>form</title>
+</head>
+
+<style type="text/css">
+	.init{margin: 20px; 
+		padding: 10px; 
+		border-style: solid;
+		background-color:lightblue;
+		border-radius: 0px;
+		font-family: verdana;
+		font-size: 20px;
+	}
+    
+    .header {
+      display: flex;
+      color: red;
+      align-items: center;
+      border-radius: 8px;
+      /*box-shadow: 0 0 8px;*/
+    }
+    .logo {
+      flex: 1;
+      text-align: center;
+    }
+    .logo img {
+      max-height: 120px;
+    }
+    .title {
+      flex: 3;
+      font-size: 45px;
+      font-weight: bold;
+      color: orange;
+      font-family: baloo;
+      text-align: center;
+    }
+
+	 /* Định dạng cho thanh menu */
+        nav {
+            background-color: darkblue;
+            overflow: hidden;
+            margin: 20px;
+            justify-content: center;
+            display: flex;
+            /*justify-content: space-between; */ /* Giãn đều nhau */
+            /*flex-grow: 1; */
+        }
+            
+
+    /* Định dạng cho các liên kết trong menu */
+        nav a {
+            float: left;
+            display: block;
+            color: yellow;
+            text-align: center;
+            padding: 15px;
+            text-decoration: none;
+        }
+
+    /* Hiệu ứng khi di chuột vào liên kết trong menu */
+        nav a:hover {
+            background-color: yellow;
+            color: red;
+        }
+
+	/* Định dạng menu con */
+        .dropdown {
+            float: left;
+            overflow: hidden;
+        }
+        .dropdown .dropbtn {
+            font-size: 16px;  
+            border: none;
+            outline: none;
+            color: yellow;
+            padding: 14px 16px;
+            background-color: inherit;
+            font-family: inherit;
+            margin: 0;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: lightskyblue;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+        }
+
+        /* CSS link trong menu con */
+        .dropdown-content a {
+            float: none;
+            color: blue;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            text-align: left;
+        }
+	/* Hiệu ứng khi di chuột vào liên kết trong menu */
+        .dropdown-content a:hover {
+            background-color: #ddd;
+            color: red;
+            background-color: yellow;
+            color: red;
+        }
+		
+	   .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        
+    .main {margin: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      padding: 10px;
+      gap: 20px; /* Giãn khoảng cách giữa các ô */
+    }
+
+    .box {
+      flex: 1 1 calc(50% - 30px);
+      padding: 10px;
+      border: 1px solid;
+      box-sizing: border-box;
+      background-color: lightpink;
+    }
+
+    /* Chân trang */
+    .footer{color: violet;
+		border-radius: 10px;
+		padding: 20px;
+	}
+	
+    h1{color: blue; font-family: tahoma;}
+</style>
+
+<body>
+
+<div class="init header">
+  <div class="logo">
+     <img src="anh.jpg" alt="Err" style="width: 30%; height: auto;"> 
+  </div>
+  <div class="title">
+   QUÊ TÔI
+  </div>
+</div>
+
+	
+<!-- Thanh menu -->
+    <nav>
+        <a href="#home">Trang chủ</a>
+        <a href="#about">Giới thiệu</a> 
+      
+        <!-- Menu Dịch vụ có menu con -->
+        <div class="dropdown">
+            <button class="dropbtn">Lựa chọn</button>
+            <div class="dropdown-content">
+                <a href="#sub1"> Mục 1 </a>
+                <a href="#sub2"> Mục 1 </a>
+                <a href="#sub3"> Mục 1 </a>
+                
+            </div>
+        </div>
+        <a href="#contact">Liên hệ</a>
+        <a href="thanhvien.html" target="_blank">Về chúng tôi</a>
+        <a href="https://ngoccs.edu.vn" target="_blank">Người hướng dẫn</a>
+    </nav>
+
+		
+	<div class="main">
+	
+        <div class="box">
+            <h1 style="font-family: baloo;"> QUÊ HƯƠNG </h1>
+            <table>
+            <tr style="font-style: italic;"> <td width="300">    
+            Quê hương là nơi mỗi con người được sinh ra và lớn lên, gắn liền với những kỉ niệm đầu đời không thể nào quên. Đó là mảnh đất có cảnh vật quen thuộc, con người giản dị, cần cù và giàu lòng yêu thương. Qua năm tháng, quê hương không chỉ nuôi dưỡng con người về mặt vật chất mà còn bồi đắp tâm hồn, hình thành nhân cách và lối sống. Dù cuộc sống có nhiều đổi thay và con người có đi xa đến đâu, quê hương vẫn luôn là cội nguồn thiêng liêng, là điểm tựa tinh thần vững chắc và là nơi khơi dậy niềm tự hào, gắn bó trong mỗi người. <br>                       
+            </td>
+         <img src="anhque.jpg" alt="Err" style="width: 70%; height: auto;">  
+        </tr>
+    </table>
+        </div>
+        <div class="box">
+            <h1 style="font-family: baloo;">HÌNH ẢNH QUÊ HƯƠNG </h1>
+           <img src="treem.jpg" alt="Err" style="width: 60%; height: auto;">
+          <img src="thadieu.jpg" alt="Err" style="width: 60%; height: auto;">
+        </div>
+        <div class="box">
+            <h1 style="font-family: baloo;">GIAI ĐIỆU QUÊ HƯƠNG </h1>
+           <audio src="ammhac.mp3"controls></audio>
+         <em>  <p> "Bao giờ cho đến ngày xưa</p>
+           <p> Con gà cục tác ban trưa nắng hè</p>
+           <p>Gió đồng thổi lộng bờ tre</p>
+           <p> Mẹ đi thăm lúa trên xe đạp gầy</p>
+           <p> Bố ta gánh vữa thợ xây</p>
+           <p> Tay khuân gạch ống </p>
+           <p> Áo đầy mồ hôi..."</p></em>
+        </div>
+        <div class="box">
+            <h1 style="font-family: baloo;">THƯỚC PHIM QUÊ HƯƠNG</h1>
+            <p><video src="quetoi.mp4" controls width="500" >  </p>
+        </div>
+    
+
+	</div>
+	   
+    <div class="init" style="background-color:lightskyblue; box-shadow: 0 0 8px;">
+    <!-- FORM -->
+<div class="init form-area">
+    <h2>📩 FORM LIÊN HỆ</h2>
+    <form>
+        <h2 style="color:#0d47a1; text-align:center;">
+    📋 Góp ý cho dự án “QUÊ TÔI"
+</h2>
+
+<form style="max-width:600px; margin:auto; font-size:18px;">
+
+    <!-- Họ và tên -->
+    <label>Họ và tên:</label><br>
+    <input type="text" placeholder="Nhập họ và tên"
+           style="width:100%; padding:10px; margin:8px 0 15px;
+           border-radius:8px; border:1px solid #ccc;"><br>
+
+    <!-- Lớp -->
+    <label>Lớp:</label><br>
+    <input type="text" placeholder="Ví dụ: 12A, 11B"
+           style="width:100%; padding:10px; margin:8px 0 15px;
+           border-radius:8px; border:1px solid #ccc;"><br>
+
+    <!-- Email -->
+    <label>Email:</label><br>
+    <input type="email" placeholder="example@gmail.com"
+           style="width:100%; padding:10px; margin:8px 0 15px;
+           border-radius:8px; border:1px solid #ccc;"><br>
+
+    <!-- Góp ý -->
+    <label>Cảm nhận / Góp ý:</label><br>
+    <textarea rows="5" placeholder="Nhập cảm nhận hoặc góp ý của bạn..."
+              style="width:100%; padding:10px; margin:8px 0 15px;
+              border-radius:8px; border:1px solid #ccc;"></textarea><br>
+
+    <!-- Nút gửi -->
+    <button type="submit"
+            style="background:seagreen; color:white;
+            padding:12px 20px; border:none;
+            border-radius:8px; font-size:18px;
+            cursor:pointer;">
+        👉 Gửi góp ý
+    </button>
+
+</form>
+
+<p style="text-align:center; font-style:italic; margin-top:15px;">
+    Mọi ý kiến đóng góp của bạn sẽ giúp nhóm hoàn thiện dự án tốt hơn.<br>
+    Xin chân thành cảm ơn!
+</p>
+
+    </form>
+    </div>
+
+	<div class="init footer"> 
+		<div style="color: red;"> ©️ TÁC GIẢ: Nguyễn Thị Liên 💗 </div>
+		<div style="color: blue;"> 📧 Địa chỉ: Lớp 12A3 - THPT NBK - Gia Lai </div>
+        <div style="color: violet;"> 📧 Email: nguyenlien@gmail.com </div>
+
+	</div>
+</body>
+</html>
